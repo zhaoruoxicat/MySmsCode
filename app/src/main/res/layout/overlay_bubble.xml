@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@android:color/white"
+    android:elevation="12dp"
+    android:minWidth="220dp"
+    android:orientation="vertical"
+    android:padding="10dp">
+
+    <!-- 上半部分：标题 + 号码 + 时间 + 验证码 + 内容
+         这一块作为拖动区域（drag_area） -->
+    <LinearLayout
+        android:id="@+id/drag_area"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- 标题行 -->
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="最新验证码"
+            android:textStyle="bold"
+            android:textSize="14sp" />
+
+        <!-- 号码 + 时间 -->
+        <LinearLayout
+            android:layout_marginTop="4dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvPhone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="12sp" />
+
+            <Space
+                android:layout_width="12dp"
+                android:layout_height="0dp" />
+
+            <TextView
+                android:id="@+id/tvTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="12sp" />
+        </LinearLayout>
+
+        <!-- 验证码大字显示 -->
+        <TextView
+            android:id="@+id/tvCode"
+            android:layout_marginTop="6dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="暂无验证码"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <!-- 原始短信内容 -->
+        <TextView
+            android:id="@+id/tvContent"
+            android:layout_marginTop="4dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="暂无内容"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- 按钮行：复制验证码 / 刷新 / 关闭 -->
+    <LinearLayout
+        android:layout_marginTop="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnCopyCode"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:text="📋复制" />
+
+        <Space
+            android:layout_width="6dp"
+            android:layout_height="0dp" />
+
+        <Button
+            android:id="@+id/btnRefresh"
+            android:layout_width="50dp"
+            android:layout_height="36dp"
+            android:text="🔄刷新" />
+
+        <Space
+            android:layout_width="6dp"
+            android:layout_height="0dp" />
+
+        <Button
+            android:id="@+id/btnClose"
+            android:layout_width="50dp"
+            android:layout_height="36dp"
+            android:text="❌" />
+    </LinearLayout>
+
+</LinearLayout>

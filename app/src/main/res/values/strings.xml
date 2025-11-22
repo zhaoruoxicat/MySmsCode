@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">我的验证码</string>
+
+    <string name="settings_title">首次配置 API</string>
+    <string name="settings_desc">
+        请输入你的短信转发服务接口地址和访问 token。
+        之后应用会通过这个接口获取最新验证码并在悬浮窗中显示。
+    </string>
+</resources>
