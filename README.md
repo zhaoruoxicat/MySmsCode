@@ -16,6 +16,7 @@ https://github.com/zhaoruoxicat/SMS-Forwarder
 - 点击复制验证码  
 - 手动刷新  
 - 关闭浮窗  
+![Screenshot_2025-11-22-15-08-52-241_com miui home](https://github.com/user-attachments/assets/5895fa05-b135-406d-851e-c6fdb1f44802)
 
 ## 3. 支持的 Android 版本
 
@@ -37,6 +38,7 @@ https://你的域名/
 ### 第三步：首次打开填写：  
 - API 地址（不含 token）  
 - Token
+![Screenshot_2025-11-22-15-06-57-198_my sms code](https://github.com/user-attachments/assets/e9942ebc-d9d2-4068-83ca-bbea17d460ba)
 
 ### 第四步：允许悬浮窗权限  
 
